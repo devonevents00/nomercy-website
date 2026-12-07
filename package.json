@@ -1,0 +1,27 @@
+{
+  "name": "nomercy-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "No Mercy Open Air Festival – single page website (React + Vite, Cloudflare Pages)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bebas-neue": "^5.1.0",
+    "@fontsource/montserrat": "^5.1.0",
+    "@fontsource/oswald": "^5.1.0",
+    "@fontsource/rajdhani": "^5.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
